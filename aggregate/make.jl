@@ -26,7 +26,7 @@ packages = [
     package("PsychometricsBazaarBase"),
 ]
 navigation = [
-    MD.MultiDocRef(; name = "Julia Psychometrics Bazaar", path = "learn",
+    MD.MultiDocRef(; name = "JuliaPsychometricsBazaar", path = "learn",
         upstream = tutorials, fix_canonical_url = false),
     MD.DropdownNav("Packages", packages),
     MD.Link("GitHub", "https://github.com/JuliaPsychometricsBazaar"),

@@ -24,7 +24,7 @@ for name in examples
 end
 
 makedocs(;
-    sitename = "Julia Psychometrics Bazaar",
+    sitename = "JuliaPsychometricsBazaar",
     remotes = nothing,
     format = Documenter.HTML(; prettyurls = true, edit_link = nothing,
         inventory_version = "main",

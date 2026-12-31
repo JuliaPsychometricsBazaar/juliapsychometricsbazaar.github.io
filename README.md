@@ -1,7 +1,7 @@
-# Julia Psychometrics Bazaar documentation
+# JuliaPsychometricsBazaar documentation
 
 Cross-package tutorials and a searchable documentation site for the
-[Julia Psychometrics Bazaar](https://github.com/JuliaPsychometricsBazaar) packages.
+[JuliaPsychometricsBazaar](https://github.com/JuliaPsychometricsBazaar) packages.
 
 ## Build and preview
 

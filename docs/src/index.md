@@ -1,4 +1,4 @@
-# Julia Psychometrics Bazaar
+# JuliaPsychometricsBazaar
 
 An item bank describes how the probability of an answer changes with ability.
 Start with a single item of difficulty zero and discrimination one. How likely
