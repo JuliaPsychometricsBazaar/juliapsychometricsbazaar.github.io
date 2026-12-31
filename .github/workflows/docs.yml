@@ -26,8 +26,6 @@ jobs:
       - uses: julia-actions/cache@v2
       - name: Build tutorials and collect published package sites
         run: ./build.sh
-        env:
-          SITE_ROOT: /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build

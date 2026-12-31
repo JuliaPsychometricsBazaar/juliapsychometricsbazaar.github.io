@@ -40,7 +40,7 @@ Use the **Packages** menu to open each package's guides and API reference.
 ## Run the examples locally
 
 With Julia 1.13 or later, run the following from the root of
-[JuliaPsychometricsBazaarDocs](https://github.com/JuliaPsychometricsBazaar/JuliaPsychometricsBazaarDocs).
+[the documentation repository](https://github.com/JuliaPsychometricsBazaar/juliapsychometricsbazaar.github.io).
 Keep the project active so the examples can find the data and package versions
 used here.
 

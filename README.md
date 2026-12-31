@@ -1,4 +1,4 @@
-# JuliaPsychometricsBazaarDocs
+# Julia Psychometrics Bazaar documentation
 
 Cross-package tutorials and a searchable documentation site for the
 [Julia Psychometrics Bazaar](https://github.com/JuliaPsychometricsBazaar) packages.
@@ -75,7 +75,10 @@ package and commit the updated project and manifest together.
 
 ## Publish
 
-For a GitHub project site, select **GitHub Actions** as the Pages source.
+This repository publishes the organization site at
+[https://juliapsychometricsbazaar.github.io/](https://juliapsychometricsbazaar.github.io/).
+In **Settings → Pages**, select **GitHub Actions** as the source.
+Leave `SITE_ROOT` unset so the search index uses the domain root.
 [The workflow](.github/workflows/docs.yml) builds pull requests and deploys
 from `main` on pushes, manual runs and a weekly refresh.
 

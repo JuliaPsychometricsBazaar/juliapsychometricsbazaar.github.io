@@ -28,7 +28,7 @@ makedocs(;
     remotes = nothing,
     format = Documenter.HTML(; prettyurls = true, edit_link = nothing,
         inventory_version = "main",
-        repolink = "https://github.com/JuliaPsychometricsBazaar/JuliaPsychometricsBazaarDocs"),
+        repolink = "https://github.com/JuliaPsychometricsBazaar/juliapsychometricsbazaar.github.io"),
     pages = [
         "Getting started" => "index.md",
         "Examples" => ["examples/$name.md" for name in examples],
